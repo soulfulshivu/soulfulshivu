@@ -1,4 +1,3 @@
-## Hi there 👋
 # Hi there, I'm Shivanshi! 👋
 
 I'm a 3rd-year **CSE (AI & ML)** undergrad at **Ghani Khan Choudhury Institute of Engineering and Technology (CFTI) '28** (and a South Point High School '24 alum). I love turning messy ideas into working prototypes—whether that's AI-powered public health dashboards, voice-controlled campus mini-games, or contributing to open-source Python ecosystems.
