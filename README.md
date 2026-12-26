@@ -15,40 +15,7 @@ I'm a 3rd-year **CSE (AI & ML)** undergrad at **Ghani Khan Choudhury Institute o
 
 ---
 
-### ✨ Featured Projects
 
-| Project | Description | Tech / Focus |
-| :--- | :--- | :--- |
-| **[DengueShieldAI](https://github.com/soulfulshivu/DengueShieldAI)** | AI-powered dengue surveillance & early-warning platform with ward-level risk assessment and interactive dashboards. | `ML` `HTML` `Data Analytics` |
-| **[CODEVOLT: Campus Chaos](https://github.com/soulfulshivu/CODEVOLT_-Campus_Chaos)** | A humorous, college-themed browser mini-game with real-time interactivity. | `JavaScript` `Web` |
-| **[WasteWise-AI](https://github.com/soulfulshivu/WasteWise-AI)** | Built for IIT Kharagpur's *Fugacity '26* coding competition. | `JavaScript` `AI` |
-| **[AI-Career-Copilot](https://github.com/soulfulshivu/AI-Career-Copilot)** | Finalist build for IIT (ISM) Dhanbad *E-Summit '26*. | `CSS` `AI` |
-| **[Intelligent Book Recommendation](https://github.com/soulfulshivu/Intelligent-Book-Recommendation)** | Hybrid recommendation engine combining popularity, content-based, and collaborative filtering. | `Python` `Jupyter` `ML` |
-| **[AI Travel Planner](https://github.com/soulfulshivu/AI-Travel-Planner)** | Generative AI internship project for smart itinerary planning. | `GenAI` `Jupyter` |
-| **[Cardiovascular Disease Detection](https://github.com/soulfulshivu/Cardiovascular-Disease-Detection)** | Predictive modeling project built during my AI internship. | `Python` `Jupyter` `ML` |
-
----
-
-### 🌍 Open Source Contributions & Forks
-Currently exploring, learning from, and contributing to:
-`scikit-learn` · `pandas` · `apache/airflow` · `marimo` · `zulip-terminal` · `sbi` · `pallets/flask` · `python/devguide`
-
----
-
-### 🧰 Tech Stack
-**Languages:** Python · JavaScript · HTML · CSS  
-**Data & AI:** Scikit-learn · Pandas · Jupyter Notebooks · Generative AI  
-**Tools & Workflow:** GitHub · Google Colab · Kaggle
-
----
-
-### 📊 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=soulfulshivu&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soulfulshivu&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
-</p>
-
----
 
 *Always open to collaborating on cool AI/ML builds, hackathons, or open-source issues—feel free to reach out!*
 <!--
